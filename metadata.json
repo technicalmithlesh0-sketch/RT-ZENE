@@ -1,0 +1,6 @@
+{
+  "name": "RT ZENE",
+  "description": "Tactical Android 15 gaming utility with floating reticle overlay, FOV ring, aim reflex trainer, and real-time display diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

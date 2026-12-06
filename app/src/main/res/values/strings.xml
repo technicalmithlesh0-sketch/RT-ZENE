@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">RT ZENE</string>
+    <string name="app_subtitle">TACTICAL UTILITY ENGINE • ANDROID 15</string>
+    <string name="aim_trainer_title">Aim &amp; Reflex Trainer</string>
+
+    <!-- VIP Auth -->
+    <string name="vip_gate_title">VIP ACCESS GATEWAY</string>
+    <string name="vip_gate_subtitle">Enter your RT ZENE activation key. Verification uses local cryptographic checksum validation on this device.</string>
+    <string name="hint_activation_key">RTZ-XXXX-XXXX-XXXX</string>
+    <string name="btn_verify_key">AUTHENTICATE</string>
+    <string name="btn_get_key">GET KEY</string>
+    <string name="btn_logout">LOGOUT</string>
+    <string name="btn_reset_prefs">RESET CONFIG</string>
+
+    <!-- Status -->
+    <string name="status_locked">LOCKED</string>
+    <string name="status_vip_active">VIP ACTIVE</string>
+    <string name="status_permission_granted">GRANTED</string>
+    <string name="status_permission_required">REQUIRED</string>
+
+    <!-- Overlay Engine -->
+    <string name="overlay_engine_title">FLOATING OVERLAY ENGINE</string>
+    <string name="overlay_permission_label">Display Over Other Apps</string>
+    <string name="notification_permission_label">Android 15 Service Alerts</string>
+    <string name="btn_grant_permission">GRANT</string>
+    <string name="btn_start_overlay">LAUNCH FLOATING OVERLAY</string>
+    <string name="btn_stop_overlay">STOP OVERLAY SERVICE</string>
+
+    <!-- Crosshair & FOV -->
+    <string name="crosshair_module_title">CUSTOM CROSSHAIR</string>
+    <string name="fov_module_title">FOV BOUNDARY RING</string>
+    <string name="label_size">Size</string>
+    <string name="label_stroke">Stroke</string>
+    <string name="label_radius">Radius</string>
+    <string name="label_color">Reticle Color</string>
+
+    <!-- Aim Trainer -->
+    <string name="trainer_module_title">AIM &amp; REFLEX TRAINER</string>
+    <string name="trainer_module_desc">Standalone interactive target drill with reaction latency, live accuracy tracking, and countdown timer.</string>
+    <string name="btn_launch_trainer">OPEN AIM TRAINER</string>
+    <string name="btn_start_drill">START DRILL</string>
+    <string name="btn_reset_drill">RESET</string>
+
+    <!-- Hardware HUD -->
+    <string name="hud_module_title">HARDWARE &amp; PERFORMANCE HUD</string>
+    <string name="hud_disclaimer">Device-level diagnostics only (Display.getMode() &amp; Choreographer). Does not read external game memory or fabricate FPS.</string>
+    <string name="hud_overlay_toggle">Floating Diagnostics Chip</string>
+
+    <!-- Authorized Telemetry -->
+    <string name="telemetry_module_title">AUTHORIZED TELEMETRY INTERFACE</string>
+    <string name="telemetry_module_desc">Modular adapter boundary prepared strictly for documented, developer-authorized telemetry SDKs. No memory reading, packet sniffing, or game modification.</string>
+
+    <!-- Notification -->
+    <string name="notif_channel_name">RT ZENE Overlay Service</string>
+    <string name="notif_channel_desc">Keeps the user-controlled floating crosshair and diagnostics overlay active.</string>
+    <string name="notif_title">RT ZENE Overlay Active</string>
+    <string name="notif_body">Tap to open console or manage floating reticle.</string>
+    <string name="notif_action_stop">Stop Overlay</string>
+</resources>

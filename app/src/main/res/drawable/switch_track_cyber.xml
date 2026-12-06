@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="true">
+        <shape android:shape="rectangle">
+            <size android:width="48dp" android:height="26dp" />
+            <solid android:color="#4D00F0FF" />
+            <stroke android:width="1.5dp" android:color="#FF00F0FF" />
+            <corners android:radius="13dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <size android:width="48dp" android:height="26dp" />
+            <solid android:color="#FF1A1F2B" />
+            <stroke android:width="1dp" android:color="#66FF1E42" />
+            <corners android:radius="13dp" />
+        </shape>
+    </item>
+</selector>

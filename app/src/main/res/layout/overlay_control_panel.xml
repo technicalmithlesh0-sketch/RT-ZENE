@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/overlayPanelRoot"
+    android:layout_width="304dp"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_overlay_panel"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <!-- Drag Handle + Title + Collapse / Stop -->
+    <LinearLayout
+        android:id="@+id/overlayHeaderDrag"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingBottom="8dp">
+
+        <ImageView
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:contentDescription="@string/app_name"
+            android:src="@drawable/ic_rt_badge" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:fontFamily="sans-serif-black"
+            android:letterSpacing="0.08"
+            android:text="RT ZENE // PANEL"
+            android:textColor="@color/cyber_text_primary"
+            android:textSize="13sp" />
+
+        <Button
+            android:id="@+id/btnOverlayCollapse"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_btn_cyan_outline"
+            android:contentDescription="Minimize Panel"
+            android:text="—"
+            android:textColor="@color/cyber_cyan"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/btnOverlayStop"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginStart="6dp"
+            android:background="@drawable/bg_btn_crimson"
+            android:contentDescription="Close Overlay"
+            android:text="X"
+            android:textColor="@color/white"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:maxHeight="340dp"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Crosshair Quick Toggle & Controls -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="monospace"
+                    android:text="CROSSHAIR"
+                    android:textColor="@color/cyber_cyan"
+                    android:textSize="12sp" />
+
+                <Switch
+                    android:id="@+id/overlaySwitchCrosshair"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:minWidth="48dp"
+                    android:minHeight="48dp"
+                    android:thumb="@drawable/switch_thumb_cyber"
+                    android:track="@drawable/switch_track_cyber" />
+            </LinearLayout>
+
+            <SeekBar
+                android:id="@+id/overlaySeekCrosshairSize"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:max="40"
+                android:minHeight="32dp"
+                android:progressDrawable="@drawable/seekbar_progress_cyber"
+                android:splitTrack="false"
+                android:thumb="@drawable/seekbar_thumb_cyber" />
+
+            <!-- FOV Circle Quick Toggle & Radius -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="monospace"
+                    android:text="FOV RING"
+                    android:textColor="@color/cyber_cyan"
+                    android:textSize="12sp" />
+
+                <Switch
+                    android:id="@+id/overlaySwitchFov"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:minWidth="48dp"
+                    android:minHeight="48dp"
+                    android:thumb="@drawable/switch_thumb_cyber"
+                    android:track="@drawable/switch_track_cyber" />
+            </LinearLayout>
+
+            <SeekBar
+                android:id="@+id/overlaySeekFovRadius"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:max="180"
+                android:minHeight="32dp"
+                android:progressDrawable="@drawable/seekbar_progress_cyber"
+                android:splitTrack="false"
+                android:thumb="@drawable/seekbar_thumb_cyber" />
+
+            <!-- Diagnostics HUD Toggle -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="monospace"
+                    android:text="DEVICE HUD"
+                    android:textColor="@color/cyber_cyan"
+                    android:textSize="12sp" />
+
+                <Switch
+                    android:id="@+id/overlaySwitchHud"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:minWidth="48dp"
+                    android:minHeight="48dp"
+                    android:thumb="@drawable/switch_thumb_cyber"
+                    android:track="@drawable/switch_track_cyber" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvOverlayLiveDiag"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:fontFamily="monospace"
+                android:text="DISPLAY: --Hz | FRAME: --ms"
+                android:textColor="@color/cyber_green"
+                android:textSize="11sp" />
+
+            <!-- Quick Actions -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnOverlayCycleColor"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="6dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_btn_cyan_outline"
+                    android:minHeight="48dp"
+                    android:text="COLOR"
+                    android:textColor="@color/cyber_cyan"
+                    android:textSize="11sp" />
+
+                <Button
+                    android:id="@+id/btnOverlayOpenApp"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_btn_crimson"
+                    android:minHeight="48dp"
+                    android:text="CONSOLE"
+                    android:textColor="@color/white"
+                    android:textSize="11sp" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
